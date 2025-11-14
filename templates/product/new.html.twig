@@ -1,9 +1,10 @@
 {% extends ’ base . html . twig ’ %}
 {% block title %}{{ title | default ( ’ Nouveau produit ’) }}{% endblock %}
 {% block body %}
+<a href ="{{ path ( ’ product_index ’) }}" > Retour la liste </ a >
 <h1 >{{ title | default (’ Ajouter un produit ’) }} </ h1 >
 {{ form_start ( form ) }}
 {{ form_widget ( form ) }}
 {{ form_end ( form ) }}
-<a href ="{{ path ( ’ product_index ’) }}" > Retour la liste </ a >
+
 {% endblock %}
